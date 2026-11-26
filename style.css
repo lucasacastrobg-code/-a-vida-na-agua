@@ -1,0 +1,209 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: #123b50;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #003b5c;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+
+/* MENU */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: aqua;
+}
+
+
+/* IMAGEM PRINCIPAL */
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* SEÇÕES */
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: darkblue;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* CARTÕES */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #007c9e;
+    margin-bottom: 10px;
+}
+
+
+/* PRESERVAÇÃO */
+
+#preservacao {
+    background-color: #b2e8f5;
+}
+
+
+/* CURIOSIDADES */
+
+#curiosidades {
+    background-color: #e0f7fa;
+}
+
+
+/* IMAGEM FINAL */
+
+.imagem-final img {
+    width: 100%;
+    max-width: 800px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #003b5c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+
+/* ADAPTAÇÃO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .banner img {
+        height: 230px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+}
+
+/* IMAGENS DOS ANIMAIS */
+
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+#animais {
+    text-align: center;
+}
+
+#animais .card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 220px;
+    margin: 10px;
+}
+
+/* IMAGENS DOS ANIMAIS */
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 700px) {
+    #animais .card {
+        display: block;
+        width: 100%;
+        margin: 15px auto;
+    }
+}
